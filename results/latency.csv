@@ -1,0 +1,3 @@
+policy,profile,device,samples,p50_ms,p90_ms,p99_ms
+VLA-JEPA,a100-40gb-vla-jepa-g1,a100,300,293.5,298.5,308.3
+GR00T A,a100-40gb-groot-n17-sonic,a100,300,203.5,206.0,209.1
