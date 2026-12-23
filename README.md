@@ -118,3 +118,5 @@ Because of the Something-Something v2 terms, the VLA-JEPA checkpoint trained her
 | `docs/*.gif` | the renders above |
 
 The scenes, datasets and GR00T policies are described in [kite-ml/g1-sonic-tables-report](https://github.com/kite-ml/g1-sonic-tables-report). The SONIC controller and GR00T N1.7 are NVIDIA's (CC-BY-4.0 and NVIDIA's model licence).
+
+Published by [Kite](https://kiteml.com).
